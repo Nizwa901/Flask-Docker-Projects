@@ -1,0 +1,13 @@
+
+services:
+  rag-chatbot:
+    build: .
+    ports:
+      - "5000:5000"
+    env_file:
+      - .env
+    volumes:
+      - ./documents:/app/documents
+      - ./vectorstore:/app/vectorstore
+      - ./chat_history.db:/app/chat_history.db
+      - ./chroma.sqlite3:/app/chroma.sqlite3

@@ -1,0 +1,27 @@
+# Environment variables - NEVER upload
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# SQLite databases
+*.db
+*.sqlite3
+
+# ChromaDB vector data
+chroma.sqlite3
+vectorstore/
+vectorstores/
+
+# Uploaded documents
+documents/
+
+# OS files
+.DS_Store
+desktop.ini
+Thumbs.db
+
+# VS Code
+.vscode/
